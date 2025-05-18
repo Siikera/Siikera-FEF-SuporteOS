@@ -1,0 +1,987 @@
+2024-09-12T19:41:31.952-03:00  INFO 12304 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Starting SuporteosApplication using Java 17.0.10 with PID 12304 (C:\Users\Victor\Desktop\suporteos\target\classes started by Vitinho in C:\Users\Victor\Desktop\suporteos)
+2024-09-12T19:41:31.952-03:00  INFO 12304 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : The following 1 profile is active: "test"
+2024-09-12T19:41:32.030-03:00  INFO 12304 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-09-12T19:41:32.030-03:00  INFO 12304 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-09-12T19:41:32.879-03:00  INFO 12304 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-09-12T19:41:32.912-03:00  INFO 12304 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 18 ms. Found 0 JPA repository interfaces.
+2024-09-12T19:41:33.638-03:00  INFO 12304 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2024-09-12T19:41:33.654-03:00  INFO 12304 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-09-12T19:41:33.654-03:00  INFO 12304 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2024-09-12T19:41:33.701-03:00  INFO 12304 --- [suporteos] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-09-12T19:41:33.701-03:00  INFO 12304 --- [suporteos] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1671 ms
+2024-09-12T19:41:33.746-03:00  INFO 12304 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-09-12T19:41:34.030-03:00  INFO 12304 --- [suporteos] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cursodb user=SA
+2024-09-12T19:41:34.030-03:00  INFO 12304 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-09-12T19:41:34.046-03:00  INFO 12304 --- [suporteos] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cursodb'
+2024-09-12T19:41:34.277-03:00  INFO 12304 --- [suporteos] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-09-12T19:41:34.346-03:00  INFO 12304 --- [suporteos] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2024-09-12T19:41:34.377-03:00  INFO 12304 --- [suporteos] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@2dc564e7
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@2dc564e7
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@2dc564e7
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@4cab728c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@4cab728c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration true_false -> org.hibernate.type.BasicTypeReference@58f97e75
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@58f97e75
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@48a096a1
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@48a096a1
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@4e44310e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@4e44310e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@4e44310e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary -> org.hibernate.type.BasicTypeReference@596c0558
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@596c0558
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [B -> org.hibernate.type.BasicTypeReference@596c0558
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@698fdd3d
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@698fdd3d
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration image -> org.hibernate.type.BasicTypeReference@50704391
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration blob -> org.hibernate.type.BasicTypeReference@3477583b
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@3477583b
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@503a1f7a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@47cb4675
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@1575f9d6
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@1575f9d6
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@1575f9d6
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration integer -> org.hibernate.type.BasicTypeReference@1b4dcdc3
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration int -> org.hibernate.type.BasicTypeReference@1b4dcdc3
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@1b4dcdc3
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@1b0cd01f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@1b0cd01f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@1b0cd01f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@669c5e5
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@669c5e5
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@669c5e5
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@3c6827b7
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@3c6827b7
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@3c6827b7
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@49bed62c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@49bed62c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@344f6b2c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@344f6b2c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character -> org.hibernate.type.BasicTypeReference@7cc1d6ad
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char -> org.hibernate.type.BasicTypeReference@7cc1d6ad
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@7cc1d6ad
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@1e9131d
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration string -> org.hibernate.type.BasicTypeReference@3ed9aaba
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@3ed9aaba
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nstring -> org.hibernate.type.BasicTypeReference@7100b046
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration characters -> org.hibernate.type.BasicTypeReference@3066475
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char[] -> org.hibernate.type.BasicTypeReference@3066475
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [C -> org.hibernate.type.BasicTypeReference@3066475
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@4a3efef3
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration text -> org.hibernate.type.BasicTypeReference@39411174
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ntext -> org.hibernate.type.BasicTypeReference@4d37149a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration clob -> org.hibernate.type.BasicTypeReference@7da2e485
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@7da2e485
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nclob -> org.hibernate.type.BasicTypeReference@405644a4
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@405644a4
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@71ad376b
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@44b6e00
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@6ea724c0
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@1c263ed4
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@4285454
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@5b4c11bf
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> org.hibernate.type.BasicTypeReference@c9aaf32
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@c9aaf32
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@21e7f0eb
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@21e7f0eb
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@67ab8a77
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@67ab8a77
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@5cd1bed4
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@5cd1bed4
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@56b6943
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@56b6943
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@1b15a1ad
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@2056688a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@71a0454a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@71a0454a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@2fdf1b4c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@1971cfd3
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@a70f64f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@7989785e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@7989785e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@2e5b1958
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@39434417
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration date -> org.hibernate.type.BasicTypeReference@348c0ffe
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@348c0ffe
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration time -> org.hibernate.type.BasicTypeReference@675cab9
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@675cab9
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@701292f6
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@701292f6
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@701292f6
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar -> org.hibernate.type.BasicTypeReference@5352031f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@5352031f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@5352031f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@7f50574
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@2ffd2731
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration instant -> org.hibernate.type.BasicTypeReference@4b9c851a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@4b9c851a
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid -> org.hibernate.type.BasicTypeReference@8152d8d
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@8152d8d
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@8152d8d
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@2764575e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@6166282c
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration class -> org.hibernate.type.BasicTypeReference@4efdc54f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@4efdc54f
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration currency -> org.hibernate.type.BasicTypeReference@6f25f058
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Currency -> org.hibernate.type.BasicTypeReference@6f25f058
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@6f25f058
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration locale -> org.hibernate.type.BasicTypeReference@6a7e9445
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@6a7e9445
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration serializable -> org.hibernate.type.BasicTypeReference@3a09f66e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@3a09f66e
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timezone -> org.hibernate.type.BasicTypeReference@1a7e9bdd
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@1a7e9bdd
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@5a191ffa
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@5a191ffa
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration url -> org.hibernate.type.BasicTypeReference@445b7440
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@445b7440
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration vector -> org.hibernate.type.BasicTypeReference@31945023
+2024-09-12T19:41:34.446-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration row_version -> org.hibernate.type.BasicTypeReference@5f5a95bf
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration object -> org.hibernate.type.JavaObjectType@61e5c04d
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@61e5c04d
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration null -> org.hibernate.type.NullType@1032afb0
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@6264f15b
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@315a6a2c
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@6881e454
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@6d4b89db
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@28605300
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@4a89572a
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@2d4da96b
+2024-09-12T19:41:34.462-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@1cf9e848
+2024-09-12T19:41:34.816-03:00  INFO 12304 --- [suporteos] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-09-12T19:41:34.917-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+2024-09-12T19:41:34.917-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+2024-09-12T19:41:34.917-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+2024-09-12T19:41:34.917-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T19:41:34.917-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(2005, ClobTypeDescriptor(STREAM_BINDING)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T19:41:34.917-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(TimestampUtcDescriptor) replaced previous registration(TimestampUtcDescriptor)
+2024-09-12T19:41:34.932-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+2024-09-12T19:41:34.932-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T19:41:34.932-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T19:41:34.932-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@1f6cf86] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@4a32ffca]
+2024-09-12T19:41:35.655-03:00  INFO 12304 --- [suporteos] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-09-12T19:41:35.655-03:00 DEBUG 12304 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@1f6cf86] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@7d886f7]
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_grupoproduto start with 1 increment by 50
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_produto start with 1 increment by 50
+2024-09-12T19:41:35.671-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table grupoproduto (
+        id integer not null,
+        status tinyint check (status between 0 and 1),
+        descricao varchar(255) not null,
+        primary key (id)
+    )
+2024-09-12T19:41:35.686-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table produto (
+        data_cadastro date,
+        idgrupoproduto integer,
+        saldo_estoque numeric(18,3) not null,
+        status tinyint check (status between 0 and 1),
+        valor_estoque numeric(17,2) not null,
+        valor_unitario numeric(18,3) not null,
+        id_produto bigint not null,
+        descricao varchar(255) not null,
+        primary key (id_produto)
+    )
+2024-09-12T19:41:35.686-03:00 DEBUG 12304 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    alter table if exists produto 
+       add constraint FKdupgm9x214hsg0i5cpu30dj16 
+       foreign key (idgrupoproduto) 
+       references grupoproduto
+2024-09-12T19:41:35.686-03:00 TRACE 12304 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@7d886f7] for TypeConfiguration
+2024-09-12T19:41:35.686-03:00  INFO 12304 --- [suporteos] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T19:41:35.749-03:00  WARN 12304 --- [suporteos] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-09-12T19:41:36.250-03:00  INFO 12304 --- [suporteos] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-09-12T19:41:36.318-03:00  INFO 12304 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2024-09-12T19:41:36.334-03:00  INFO 12304 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Started SuporteosApplication in 4.763 seconds (process running for 5.274)
+2024-09-12T19:42:31.041-03:00  INFO 12304 --- [suporteos] [http-nio-8080-exec-10] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2024-09-12T19:42:31.041-03:00  INFO 12304 --- [suporteos] [http-nio-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2024-09-12T19:42:31.041-03:00  INFO 12304 --- [suporteos] [http-nio-8080-exec-10] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2024-09-12T19:44:08.236-03:00  INFO 12304 --- [suporteos] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T19:44:08.236-03:00 DEBUG 12304 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T19:44:08.236-03:00 DEBUG 12304 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T19:44:08.236-03:00 DEBUG 12304 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T19:44:08.236-03:00 DEBUG 12304 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T19:44:08.236-03:00 TRACE 12304 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@7d886f7] for TypeConfiguration
+2024-09-12T19:44:08.236-03:00 DEBUG 12304 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@38db5ed0] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@7d886f7]
+2024-09-12T19:44:08.236-03:00  WARN 12304 --- [suporteos] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2024-09-12T19:44:08.236-03:00  INFO 12304 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-09-12T19:44:08.236-03:00  INFO 12304 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-09-12T19:46:19.383-03:00  INFO 4292 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Starting SuporteosApplication using Java 17.0.10 with PID 4292 (C:\Users\Victor\Desktop\suporteos\target\classes started by Vitinho in C:\Users\Victor\Desktop\suporteos)
+2024-09-12T19:46:19.383-03:00  INFO 4292 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : The following 1 profile is active: "test"
+2024-09-12T19:46:19.459-03:00  INFO 4292 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-09-12T19:46:19.459-03:00  INFO 4292 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-09-12T19:46:20.211-03:00  INFO 4292 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-09-12T19:46:20.234-03:00  INFO 4292 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 0 JPA repository interfaces.
+2024-09-12T19:46:20.935-03:00  INFO 4292 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2024-09-12T19:46:20.935-03:00  INFO 4292 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-09-12T19:46:20.935-03:00  INFO 4292 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2024-09-12T19:46:20.982-03:00  INFO 4292 --- [suporteos] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-09-12T19:46:20.982-03:00  INFO 4292 --- [suporteos] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1523 ms
+2024-09-12T19:46:21.029-03:00  INFO 4292 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-09-12T19:46:21.268-03:00  INFO 4292 --- [suporteos] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cursodb user=SA
+2024-09-12T19:46:21.268-03:00  INFO 4292 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-09-12T19:46:21.283-03:00  INFO 4292 --- [suporteos] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cursodb'
+2024-09-12T19:46:21.483-03:00  INFO 4292 --- [suporteos] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-09-12T19:46:21.568-03:00  INFO 4292 --- [suporteos] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2024-09-12T19:46:21.637-03:00  INFO 4292 --- [suporteos] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-09-12T19:46:21.715-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@7332579a
+2024-09-12T19:46:21.715-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@7332579a
+2024-09-12T19:46:21.715-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@7332579a
+2024-09-12T19:46:21.715-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@2eb931ec
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@2eb931ec
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration true_false -> org.hibernate.type.BasicTypeReference@61dff898
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@61dff898
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@4ac8ef89
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@4ac8ef89
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@2b27efcd
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@2b27efcd
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@2b27efcd
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary -> org.hibernate.type.BasicTypeReference@4c768d14
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@4c768d14
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [B -> org.hibernate.type.BasicTypeReference@4c768d14
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@4b876be9
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@4b876be9
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration image -> org.hibernate.type.BasicTypeReference@336151a0
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration blob -> org.hibernate.type.BasicTypeReference@7ce47a81
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@7ce47a81
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@76d62329
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@67ed639
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@3f2b6b07
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@3f2b6b07
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@3f2b6b07
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration integer -> org.hibernate.type.BasicTypeReference@60443e11
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration int -> org.hibernate.type.BasicTypeReference@60443e11
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@60443e11
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@274c865b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@274c865b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@274c865b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@57735395
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@57735395
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@57735395
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@33e4692f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@33e4692f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@33e4692f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@72916df4
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@72916df4
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@31ac53a3
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@31ac53a3
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character -> org.hibernate.type.BasicTypeReference@7c0e51f8
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char -> org.hibernate.type.BasicTypeReference@7c0e51f8
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@7c0e51f8
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@6cb3f247
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration string -> org.hibernate.type.BasicTypeReference@1534dce8
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@1534dce8
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nstring -> org.hibernate.type.BasicTypeReference@46d6b4a6
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration characters -> org.hibernate.type.BasicTypeReference@48d9ac15
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char[] -> org.hibernate.type.BasicTypeReference@48d9ac15
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [C -> org.hibernate.type.BasicTypeReference@48d9ac15
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@3b8b5e83
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration text -> org.hibernate.type.BasicTypeReference@86b0686
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ntext -> org.hibernate.type.BasicTypeReference@7bebe0a9
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration clob -> org.hibernate.type.BasicTypeReference@7e5752c5
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@7e5752c5
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nclob -> org.hibernate.type.BasicTypeReference@1fc964ca
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@1fc964ca
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@4f461e83
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@6b8c516a
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@2f89e7a4
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@7bb229ab
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@47f9258
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@d7194bc
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> org.hibernate.type.BasicTypeReference@6d25e671
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@6d25e671
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@730750f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@730750f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@7f25cae3
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@7f25cae3
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@7e7075cf
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@7e7075cf
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@3ca4021e
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@3ca4021e
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@38b88088
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@691b27ae
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@1438e94f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@1438e94f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@810ad24
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@7450c06e
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@4446bf1d
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@17e7544b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@17e7544b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@1a93b21e
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@68324292
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration date -> org.hibernate.type.BasicTypeReference@19fda6de
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@19fda6de
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration time -> org.hibernate.type.BasicTypeReference@3415eca6
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@3415eca6
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@3311bb78
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@3311bb78
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@3311bb78
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar -> org.hibernate.type.BasicTypeReference@49cd595a
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@49cd595a
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@49cd595a
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@3df2cdeb
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@2699762f
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration instant -> org.hibernate.type.BasicTypeReference@186dd3ff
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@186dd3ff
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid -> org.hibernate.type.BasicTypeReference@3b494e21
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@3b494e21
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@3b494e21
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@10ff5136
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@7dba6508
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration class -> org.hibernate.type.BasicTypeReference@bbea36b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@bbea36b
+2024-09-12T19:46:21.731-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration currency -> org.hibernate.type.BasicTypeReference@7a77dc7b
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Currency -> org.hibernate.type.BasicTypeReference@7a77dc7b
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@7a77dc7b
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration locale -> org.hibernate.type.BasicTypeReference@106b54e2
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@106b54e2
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration serializable -> org.hibernate.type.BasicTypeReference@3ed7f1c2
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@3ed7f1c2
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timezone -> org.hibernate.type.BasicTypeReference@408cb888
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@408cb888
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@45c20e6
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@45c20e6
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration url -> org.hibernate.type.BasicTypeReference@4e5aa8cb
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@4e5aa8cb
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration vector -> org.hibernate.type.BasicTypeReference@4f020923
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration row_version -> org.hibernate.type.BasicTypeReference@6a6fa0b3
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration object -> org.hibernate.type.JavaObjectType@6969f556
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@6969f556
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration null -> org.hibernate.type.NullType@15f7a17f
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@2347a2ae
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@49031af3
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@3a1e9b28
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@12ca394d
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@c86bb68
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@5d83ec89
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@138aebca
+2024-09-12T19:46:21.738-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@50c9b8a7
+2024-09-12T19:46:22.070-03:00  INFO 4292 --- [suporteos] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-09-12T19:46:22.170-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+2024-09-12T19:46:22.170-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+2024-09-12T19:46:22.170-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+2024-09-12T19:46:22.170-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T19:46:22.170-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(2005, ClobTypeDescriptor(STREAM_BINDING)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T19:46:22.170-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(TimestampUtcDescriptor) replaced previous registration(TimestampUtcDescriptor)
+2024-09-12T19:46:22.186-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+2024-09-12T19:46:22.186-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T19:46:22.186-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T19:46:22.186-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@50941be6] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@22336c69]
+2024-09-12T19:46:22.819-03:00  INFO 4292 --- [suporteos] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-09-12T19:46:22.819-03:00 DEBUG 4292 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@50941be6] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@3af7e0ab]
+2024-09-12T19:46:22.841-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T19:46:22.857-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T19:46:22.857-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T19:46:22.857-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T19:46:22.857-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_grupoproduto start with 1 increment by 50
+2024-09-12T19:46:22.857-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_produto start with 1 increment by 50
+2024-09-12T19:46:22.857-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table grupoproduto (
+        id integer not null,
+        status tinyint check (status between 0 and 1),
+        descricao varchar(255) not null,
+        primary key (id)
+    )
+2024-09-12T19:46:22.873-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table produto (
+        data_cadastro date,
+        idgrupoproduto integer,
+        saldo_estoque numeric(18,3) not null,
+        status tinyint check (status between 0 and 1),
+        valor_estoque numeric(17,2) not null,
+        valor_unitario numeric(18,3) not null,
+        id_produto bigint not null,
+        descricao varchar(255) not null,
+        primary key (id_produto)
+    )
+2024-09-12T19:46:22.873-03:00 DEBUG 4292 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    alter table if exists produto 
+       add constraint FKdupgm9x214hsg0i5cpu30dj16 
+       foreign key (idgrupoproduto) 
+       references grupoproduto
+2024-09-12T19:46:22.873-03:00 TRACE 4292 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@3af7e0ab] for TypeConfiguration
+2024-09-12T19:46:22.873-03:00  INFO 4292 --- [suporteos] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T19:46:22.942-03:00  WARN 4292 --- [suporteos] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-09-12T19:46:23.458-03:00  INFO 4292 --- [suporteos] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-09-12T19:46:23.505-03:00  INFO 4292 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2024-09-12T19:46:23.521-03:00  INFO 4292 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Started SuporteosApplication in 4.526 seconds (process running for 4.922)
+2024-09-12T19:47:14.083-03:00  INFO 4292 --- [suporteos] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T19:47:14.083-03:00 DEBUG 4292 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T19:47:14.083-03:00 DEBUG 4292 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T19:47:14.083-03:00 DEBUG 4292 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T19:47:14.083-03:00 DEBUG 4292 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T19:47:14.083-03:00 TRACE 4292 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@3af7e0ab] for TypeConfiguration
+2024-09-12T19:47:14.083-03:00 DEBUG 4292 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@61237c18] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@3af7e0ab]
+2024-09-12T19:47:14.083-03:00  WARN 4292 --- [suporteos] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2024-09-12T19:47:14.083-03:00  INFO 4292 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-09-12T19:47:14.083-03:00  INFO 4292 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-09-12T20:18:19.144-03:00  INFO 12808 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Starting SuporteosApplication using Java 17.0.10 with PID 12808 (C:\Users\Victor\Desktop\suporteos\target\classes started by Vitinho in C:\Users\Victor\Desktop\suporteos)
+2024-09-12T20:18:19.144-03:00  INFO 12808 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : The following 1 profile is active: "test"
+2024-09-12T20:18:19.231-03:00  INFO 12808 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-09-12T20:18:19.231-03:00  INFO 12808 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-09-12T20:18:19.813-03:00  INFO 12808 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-09-12T20:18:19.859-03:00  INFO 12808 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 41 ms. Found 2 JPA repository interfaces.
+2024-09-12T20:18:20.846-03:00  INFO 12808 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2024-09-12T20:18:20.869-03:00  INFO 12808 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-09-12T20:18:20.869-03:00  INFO 12808 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2024-09-12T20:18:20.933-03:00  INFO 12808 --- [suporteos] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-09-12T20:18:20.933-03:00  INFO 12808 --- [suporteos] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1702 ms
+2024-09-12T20:18:20.969-03:00  INFO 12808 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-09-12T20:18:21.200-03:00  INFO 12808 --- [suporteos] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cursodb user=SA
+2024-09-12T20:18:21.216-03:00  INFO 12808 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-09-12T20:18:21.231-03:00  INFO 12808 --- [suporteos] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cursodb'
+2024-09-12T20:18:21.400-03:00  INFO 12808 --- [suporteos] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-09-12T20:18:21.485-03:00  INFO 12808 --- [suporteos] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2024-09-12T20:18:21.549-03:00  INFO 12808 --- [suporteos] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@5df0fbb8
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@5df0fbb8
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@5df0fbb8
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@564aa362
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@564aa362
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration true_false -> org.hibernate.type.BasicTypeReference@511e83d3
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@511e83d3
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@7957e290
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@7957e290
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@23a0eb39
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@23a0eb39
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@23a0eb39
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary -> org.hibernate.type.BasicTypeReference@20f20d9c
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@20f20d9c
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [B -> org.hibernate.type.BasicTypeReference@20f20d9c
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@670fe162
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@670fe162
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration image -> org.hibernate.type.BasicTypeReference@57219ef2
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration blob -> org.hibernate.type.BasicTypeReference@6ad9831e
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@6ad9831e
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@3841e764
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@205d05ff
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@7b50c908
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@7b50c908
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@7b50c908
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration integer -> org.hibernate.type.BasicTypeReference@5d37740f
+2024-09-12T20:18:21.632-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration int -> org.hibernate.type.BasicTypeReference@5d37740f
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@5d37740f
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@6afad20a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@6afad20a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@6afad20a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@22c05057
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@22c05057
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@22c05057
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@5f25c58e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@5f25c58e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@5f25c58e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@39d44569
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@39d44569
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@502badb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@502badb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character -> org.hibernate.type.BasicTypeReference@256010c4
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char -> org.hibernate.type.BasicTypeReference@256010c4
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@256010c4
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@5498a853
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration string -> org.hibernate.type.BasicTypeReference@4f7c40a4
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@4f7c40a4
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nstring -> org.hibernate.type.BasicTypeReference@5fb8eff2
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration characters -> org.hibernate.type.BasicTypeReference@7a7b22f1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char[] -> org.hibernate.type.BasicTypeReference@7a7b22f1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [C -> org.hibernate.type.BasicTypeReference@7a7b22f1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@6bb0d7dd
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration text -> org.hibernate.type.BasicTypeReference@46e4d36f
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ntext -> org.hibernate.type.BasicTypeReference@5e3b733e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration clob -> org.hibernate.type.BasicTypeReference@7d74aea2
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@7d74aea2
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nclob -> org.hibernate.type.BasicTypeReference@101780ee
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@101780ee
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@70884628
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@752f6984
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@2d76d83d
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@14a3d8d
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@33c1828a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@3dacae3f
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> org.hibernate.type.BasicTypeReference@26802e87
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@26802e87
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@7676c98f
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@7676c98f
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@499cd019
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@499cd019
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@11194243
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@11194243
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@364ab2f1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@364ab2f1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@76303f06
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@590335c1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@2536ff8
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@2536ff8
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@61ed8879
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@16d2434d
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@563fc16b
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@4f8a58fb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@4f8a58fb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@4229bf33
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@46e55410
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration date -> org.hibernate.type.BasicTypeReference@6ef9f13e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@6ef9f13e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration time -> org.hibernate.type.BasicTypeReference@73a9319a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@73a9319a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@7c76c8fb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@7c76c8fb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@7c76c8fb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar -> org.hibernate.type.BasicTypeReference@105f56b1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@105f56b1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@105f56b1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@318e2585
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@b91f7cf
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration instant -> org.hibernate.type.BasicTypeReference@416ac756
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@416ac756
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid -> org.hibernate.type.BasicTypeReference@2b6afb14
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@2b6afb14
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@2b6afb14
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@6b0841f1
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@6f23ecd0
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration class -> org.hibernate.type.BasicTypeReference@7864c615
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@7864c615
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration currency -> org.hibernate.type.BasicTypeReference@42a2056
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Currency -> org.hibernate.type.BasicTypeReference@42a2056
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@42a2056
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration locale -> org.hibernate.type.BasicTypeReference@2d04feeb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@2d04feeb
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration serializable -> org.hibernate.type.BasicTypeReference@5d31c2f7
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@5d31c2f7
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timezone -> org.hibernate.type.BasicTypeReference@33be32a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@33be32a
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@56c64b8b
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@56c64b8b
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration url -> org.hibernate.type.BasicTypeReference@5cbf141e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@5cbf141e
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration vector -> org.hibernate.type.BasicTypeReference@fca5304
+2024-09-12T20:18:21.648-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration row_version -> org.hibernate.type.BasicTypeReference@53b4d364
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration object -> org.hibernate.type.JavaObjectType@e68ab7d
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@e68ab7d
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration null -> org.hibernate.type.NullType@35e44737
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@2600d41e
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@44ce64e
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@60f250eb
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@77387e3d
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@5738f4e0
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@34a506df
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@46227da8
+2024-09-12T20:18:21.663-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@725f3ac7
+2024-09-12T20:18:21.953-03:00  INFO 12808 --- [suporteos] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(2005, ClobTypeDescriptor(STREAM_BINDING)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(TimestampUtcDescriptor) replaced previous registration(TimestampUtcDescriptor)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T20:18:22.017-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@77af0cbb] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@47cd8da0]
+2024-09-12T20:18:22.719-03:00  INFO 12808 --- [suporteos] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-09-12T20:18:22.719-03:00 DEBUG 12808 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@77af0cbb] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@3aceab19]
+2024-09-12T20:18:22.726-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T20:18:22.726-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T20:18:22.726-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T20:18:22.726-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T20:18:22.735-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_grupoproduto start with 1 increment by 50
+2024-09-12T20:18:22.735-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_produto start with 1 increment by 50
+2024-09-12T20:18:22.735-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table grupoproduto (
+        id integer not null,
+        status tinyint check (status between 0 and 1),
+        descricao varchar(255) not null,
+        primary key (id)
+    )
+2024-09-12T20:18:22.743-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table produto (
+        data_cadastro date,
+        idgrupoproduto integer,
+        saldo_estoque numeric(18,3) not null,
+        status tinyint check (status between 0 and 1),
+        valor_estoque numeric(17,2) not null,
+        valor_unitario numeric(18,3) not null,
+        id_produto bigint not null,
+        descricao varchar(255) not null,
+        primary key (id_produto)
+    )
+2024-09-12T20:18:22.743-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    alter table if exists produto 
+       add constraint FKdupgm9x214hsg0i5cpu30dj16 
+       foreign key (idgrupoproduto) 
+       references grupoproduto
+2024-09-12T20:18:22.751-03:00 TRACE 12808 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@3aceab19] for TypeConfiguration
+2024-09-12T20:18:22.758-03:00  INFO 12808 --- [suporteos] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T20:18:23.175-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_grupoproduto
+2024-09-12T20:18:23.277-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        grupoproduto
+        (descricao, status, id) 
+    values
+        (?, ?, ?)
+2024-09-12T20:18:23.294-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_grupoproduto
+2024-09-12T20:18:23.294-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        grupoproduto
+        (descricao, status, id) 
+    values
+        (?, ?, ?)
+2024-09-12T20:18:23.302-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_produto
+2024-09-12T20:18:23.302-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:18:23.302-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_produto
+2024-09-12T20:18:23.302-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:18:23.308-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:18:23.310-03:00 DEBUG 12808 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:18:23.374-03:00  WARN 12808 --- [suporteos] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-09-12T20:18:23.891-03:00  INFO 12808 --- [suporteos] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-09-12T20:18:23.941-03:00  INFO 12808 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2024-09-12T20:18:23.957-03:00  INFO 12808 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Started SuporteosApplication in 5.206 seconds (process running for 5.666)
+2024-09-12T20:21:06.514-03:00  INFO 12808 --- [suporteos] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T20:21:06.514-03:00 DEBUG 12808 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T20:21:06.524-03:00 DEBUG 12808 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T20:21:06.524-03:00 DEBUG 12808 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T20:21:06.524-03:00 DEBUG 12808 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T20:21:06.524-03:00 TRACE 12808 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@3aceab19] for TypeConfiguration
+2024-09-12T20:21:06.524-03:00 DEBUG 12808 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@66114e81] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@3aceab19]
+2024-09-12T20:21:06.524-03:00  WARN 12808 --- [suporteos] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2024-09-12T20:21:06.524-03:00  INFO 12808 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-09-12T20:21:06.524-03:00  INFO 12808 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2024-09-12T20:21:33.124-03:00  INFO 8044 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Starting SuporteosApplication using Java 17.0.10 with PID 8044 (C:\Users\Victor\Desktop\suporteos\target\classes started by Vitinho in C:\Users\Victor\Desktop\suporteos)
+2024-09-12T20:21:33.134-03:00  INFO 8044 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : The following 1 profile is active: "test"
+2024-09-12T20:21:33.218-03:00  INFO 8044 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2024-09-12T20:21:33.218-03:00  INFO 8044 --- [suporteos] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2024-09-12T20:21:33.814-03:00  INFO 8044 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2024-09-12T20:21:33.877-03:00  INFO 8044 --- [suporteos] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 50 ms. Found 2 JPA repository interfaces.
+2024-09-12T20:21:34.975-03:00  INFO 8044 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2024-09-12T20:21:34.991-03:00  INFO 8044 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2024-09-12T20:21:34.991-03:00  INFO 8044 --- [suporteos] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.28]
+2024-09-12T20:21:35.063-03:00  INFO 8044 --- [suporteos] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2024-09-12T20:21:35.063-03:00  INFO 8044 --- [suporteos] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1844 ms
+2024-09-12T20:21:35.109-03:00  INFO 8044 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2024-09-12T20:21:35.263-03:00  INFO 8044 --- [suporteos] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:cursodb user=SA
+2024-09-12T20:21:35.263-03:00  INFO 8044 --- [suporteos] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2024-09-12T20:21:35.279-03:00  INFO 8044 --- [suporteos] [restartedMain] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:cursodb'
+2024-09-12T20:21:35.448-03:00  INFO 8044 --- [suporteos] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2024-09-12T20:21:35.517-03:00  INFO 8044 --- [suporteos] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2024-09-12T20:21:35.564-03:00  INFO 8044 --- [suporteos] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@4664d5cf
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration boolean -> org.hibernate.type.BasicTypeReference@4664d5cf
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Boolean -> org.hibernate.type.BasicTypeReference@4664d5cf
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration numeric_boolean -> org.hibernate.type.BasicTypeReference@26aaa9f1
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.NumericBooleanConverter -> org.hibernate.type.BasicTypeReference@26aaa9f1
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration true_false -> org.hibernate.type.BasicTypeReference@59be62d5
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.TrueFalseConverter -> org.hibernate.type.BasicTypeReference@59be62d5
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration yes_no -> org.hibernate.type.BasicTypeReference@55685f0d
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.YesNoConverter -> org.hibernate.type.BasicTypeReference@55685f0d
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@35c232c2
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte -> org.hibernate.type.BasicTypeReference@35c232c2
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Byte -> org.hibernate.type.BasicTypeReference@35c232c2
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary -> org.hibernate.type.BasicTypeReference@4654f0aa
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration byte[] -> org.hibernate.type.BasicTypeReference@4654f0aa
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [B -> org.hibernate.type.BasicTypeReference@4654f0aa
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration binary_wrapper -> org.hibernate.type.BasicTypeReference@5f214955
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-binary -> org.hibernate.type.BasicTypeReference@5f214955
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration image -> org.hibernate.type.BasicTypeReference@3e1133bb
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration blob -> org.hibernate.type.BasicTypeReference@66cc4364
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Blob -> org.hibernate.type.BasicTypeReference@66cc4364
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob -> org.hibernate.type.BasicTypeReference@14e950aa
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_blob_wrapper -> org.hibernate.type.BasicTypeReference@41d7c883
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@766cb7e9
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration short -> org.hibernate.type.BasicTypeReference@766cb7e9
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Short -> org.hibernate.type.BasicTypeReference@766cb7e9
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration integer -> org.hibernate.type.BasicTypeReference@72bf1d23
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration int -> org.hibernate.type.BasicTypeReference@72bf1d23
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Integer -> org.hibernate.type.BasicTypeReference@72bf1d23
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@2c0d6fde
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration long -> org.hibernate.type.BasicTypeReference@2c0d6fde
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Long -> org.hibernate.type.BasicTypeReference@2c0d6fde
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@53e1290c
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration float -> org.hibernate.type.BasicTypeReference@53e1290c
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Float -> org.hibernate.type.BasicTypeReference@53e1290c
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@40a10f66
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration double -> org.hibernate.type.BasicTypeReference@40a10f66
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Double -> org.hibernate.type.BasicTypeReference@40a10f66
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_integer -> org.hibernate.type.BasicTypeReference@4afd4454
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigInteger -> org.hibernate.type.BasicTypeReference@4afd4454
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration big_decimal -> org.hibernate.type.BasicTypeReference@dc9b14a
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.math.BigDecimal -> org.hibernate.type.BasicTypeReference@dc9b14a
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character -> org.hibernate.type.BasicTypeReference@573a40b6
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char -> org.hibernate.type.BasicTypeReference@573a40b6
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Character -> org.hibernate.type.BasicTypeReference@573a40b6
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration character_nchar -> org.hibernate.type.BasicTypeReference@1f28bf08
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration string -> org.hibernate.type.BasicTypeReference@3fd7875d
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.String -> org.hibernate.type.BasicTypeReference@3fd7875d
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nstring -> org.hibernate.type.BasicTypeReference@7f54220c
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration characters -> org.hibernate.type.BasicTypeReference@7a6ef2a0
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration char[] -> org.hibernate.type.BasicTypeReference@7a6ef2a0
+2024-09-12T20:21:35.617-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration [C -> org.hibernate.type.BasicTypeReference@7a6ef2a0
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration wrapper-characters -> org.hibernate.type.BasicTypeReference@20e4c21a
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration text -> org.hibernate.type.BasicTypeReference@238a5434
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ntext -> org.hibernate.type.BasicTypeReference@7d90560b
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration clob -> org.hibernate.type.BasicTypeReference@70e650eb
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Clob -> org.hibernate.type.BasicTypeReference@70e650eb
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration nclob -> org.hibernate.type.BasicTypeReference@7694a8ff
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.NClob -> org.hibernate.type.BasicTypeReference@7694a8ff
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob -> org.hibernate.type.BasicTypeReference@7ce79ed
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_char_array -> org.hibernate.type.BasicTypeReference@78115711
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_clob_character_array -> org.hibernate.type.BasicTypeReference@3ab221f0
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob -> org.hibernate.type.BasicTypeReference@69b2a509
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_character_array -> org.hibernate.type.BasicTypeReference@1dc7a8c3
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration materialized_nclob_char_array -> org.hibernate.type.BasicTypeReference@6f1ccdb5
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> org.hibernate.type.BasicTypeReference@440acc07
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> org.hibernate.type.BasicTypeReference@440acc07
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDateTime -> org.hibernate.type.BasicTypeReference@38ecb362
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDateTime -> org.hibernate.type.BasicTypeReference@38ecb362
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalDate -> org.hibernate.type.BasicTypeReference@18cd850c
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalDate -> org.hibernate.type.BasicTypeReference@18cd850c
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration LocalTime -> org.hibernate.type.BasicTypeReference@11b582c5
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.LocalTime -> org.hibernate.type.BasicTypeReference@11b582c5
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTime -> org.hibernate.type.BasicTypeReference@3cd0e00
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetDateTime -> org.hibernate.type.BasicTypeReference@3cd0e00
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@5ee7cab8
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@2af6d18d
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTime -> org.hibernate.type.BasicTypeReference@1768ddbc
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.OffsetTime -> org.hibernate.type.BasicTypeReference@1768ddbc
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeUtc -> org.hibernate.type.BasicTypeReference@7c3e6c5f
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithTimezone -> org.hibernate.type.BasicTypeReference@1c6ccb6a
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration OffsetTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@8a0bd3
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTime -> org.hibernate.type.BasicTypeReference@515ea343
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZonedDateTime -> org.hibernate.type.BasicTypeReference@515ea343
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithTimezone -> org.hibernate.type.BasicTypeReference@5e0d71a3
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZonedDateTimeWithoutTimezone -> org.hibernate.type.BasicTypeReference@2440c693
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration date -> org.hibernate.type.BasicTypeReference@7444955b
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Date -> org.hibernate.type.BasicTypeReference@7444955b
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration time -> org.hibernate.type.BasicTypeReference@5024642b
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Time -> org.hibernate.type.BasicTypeReference@5024642b
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timestamp -> org.hibernate.type.BasicTypeReference@651187e5
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.sql.Timestamp -> org.hibernate.type.BasicTypeReference@651187e5
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Date -> org.hibernate.type.BasicTypeReference@651187e5
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar -> org.hibernate.type.BasicTypeReference@47c7b18a
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Calendar -> org.hibernate.type.BasicTypeReference@47c7b18a
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.GregorianCalendar -> org.hibernate.type.BasicTypeReference@47c7b18a
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_date -> org.hibernate.type.BasicTypeReference@17791a64
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration calendar_time -> org.hibernate.type.BasicTypeReference@640f219c
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration instant -> org.hibernate.type.BasicTypeReference@d48ac57
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Instant -> org.hibernate.type.BasicTypeReference@d48ac57
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid -> org.hibernate.type.BasicTypeReference@77790795
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.UUID -> org.hibernate.type.BasicTypeReference@77790795
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration pg-uuid -> org.hibernate.type.BasicTypeReference@77790795
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-binary -> org.hibernate.type.BasicTypeReference@280c9924
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration uuid-char -> org.hibernate.type.BasicTypeReference@35124e78
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration class -> org.hibernate.type.BasicTypeReference@7d706699
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Class -> org.hibernate.type.BasicTypeReference@7d706699
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration currency -> org.hibernate.type.BasicTypeReference@428a930d
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Currency -> org.hibernate.type.BasicTypeReference@428a930d
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Currency -> org.hibernate.type.BasicTypeReference@428a930d
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration locale -> org.hibernate.type.BasicTypeReference@e83e7c1
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.Locale -> org.hibernate.type.BasicTypeReference@e83e7c1
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration serializable -> org.hibernate.type.BasicTypeReference@29c519e7
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.io.Serializable -> org.hibernate.type.BasicTypeReference@29c519e7
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration timezone -> org.hibernate.type.BasicTypeReference@57ffe6e8
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.util.TimeZone -> org.hibernate.type.BasicTypeReference@57ffe6e8
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration ZoneOffset -> org.hibernate.type.BasicTypeReference@41fb15e1
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.ZoneOffset -> org.hibernate.type.BasicTypeReference@41fb15e1
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration url -> org.hibernate.type.BasicTypeReference@50d75ff0
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.net.URL -> org.hibernate.type.BasicTypeReference@50d75ff0
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration vector -> org.hibernate.type.BasicTypeReference@515c7e2c
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration row_version -> org.hibernate.type.BasicTypeReference@79bc0a49
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration object -> org.hibernate.type.JavaObjectType@55dd0fec
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.lang.Object -> org.hibernate.type.JavaObjectType@55dd0fec
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration null -> org.hibernate.type.NullType@52726750
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_date -> org.hibernate.type.BasicTypeReference@2474aa4f
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_time -> org.hibernate.type.BasicTypeReference@1731ce36
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_timestamp -> org.hibernate.type.BasicTypeReference@5e841a97
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar -> org.hibernate.type.BasicTypeReference@1f0dbef0
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_date -> org.hibernate.type.BasicTypeReference@1eaa598c
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_calendar_time -> org.hibernate.type.BasicTypeReference@7736411
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_binary -> org.hibernate.type.BasicTypeReference@795d86ca
+2024-09-12T20:21:35.633-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration imm_serializable -> org.hibernate.type.BasicTypeReference@b555d2f
+2024-09-12T20:21:35.912-03:00  INFO 8044 --- [suporteos] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NCharTypeDescriptor) replaced previous registration(CharTypeDescriptor)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NVarcharTypeDescriptor) replaced previous registration(VarcharTypeDescriptor)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(LongNVarcharTypeDescriptor) replaced previous registration(LongVarcharTypeDescriptor)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(NClobTypeDescriptor(DEFAULT)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(2005, ClobTypeDescriptor(STREAM_BINDING)) replaced previous registration(ClobTypeDescriptor(DEFAULT))
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.t.d.jdbc.spi.JdbcTypeRegistry        : addDescriptor(TimestampUtcDescriptor) replaced previous registration(TimestampUtcDescriptor)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration org.hibernate.type.DurationType -> basicType@1(java.time.Duration,3015)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.type.BasicTypeRegistry     : Adding type registration java.time.Duration -> basicType@1(java.time.Duration,3015)
+2024-09-12T20:21:35.969-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@47add004] to MetadataBuildingContext [org.hibernate.boot.internal.MetadataBuildingContextRootImpl@2894f6a2]
+2024-09-12T20:21:36.636-03:00  INFO 8044 --- [suporteos] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2024-09-12T20:21:36.636-03:00 DEBUG 8044 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration@47add004] to SessionFactoryImplementor [org.hibernate.internal.SessionFactoryImpl@6a0f0b64]
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_grupoproduto start with 1 increment by 50
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create sequence seq_produto start with 1 increment by 50
+2024-09-12T20:21:36.652-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table grupoproduto (
+        id integer not null,
+        status tinyint check (status between 0 and 1),
+        descricao varchar(255) not null,
+        primary key (id)
+    )
+2024-09-12T20:21:36.668-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    create table produto (
+        data_cadastro date,
+        idgrupoproduto integer,
+        saldo_estoque numeric(18,3) not null,
+        status tinyint check (status between 0 and 1),
+        valor_estoque numeric(17,2) not null,
+        valor_unitario numeric(18,3) not null,
+        id_produto bigint not null,
+        descricao varchar(255) not null,
+        primary key (id_produto)
+    )
+2024-09-12T20:21:36.668-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    alter table if exists produto 
+       add constraint FKdupgm9x214hsg0i5cpu30dj16 
+       foreign key (idgrupoproduto) 
+       references grupoproduto
+2024-09-12T20:21:36.683-03:00 TRACE 8044 --- [suporteos] [restartedMain] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryCreated from [org.hibernate.internal.SessionFactoryImpl@6a0f0b64] for TypeConfiguration
+2024-09-12T20:21:36.683-03:00  INFO 8044 --- [suporteos] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T20:21:37.037-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_grupoproduto
+2024-09-12T20:21:37.158-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        grupoproduto
+        (descricao, status, id) 
+    values
+        (?, ?, ?)
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_grupoproduto
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        grupoproduto
+        (descricao, status, id) 
+    values
+        (?, ?, ?)
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_produto
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    select
+        next value for seq_produto
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:21:37.174-03:00 DEBUG 8044 --- [suporteos] [restartedMain] org.hibernate.SQL                        : 
+    insert 
+    into
+        produto
+        (data_cadastro, descricao, idgrupoproduto, saldo_estoque, status, valor_estoque, valor_unitario, id_produto) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2024-09-12T20:21:37.252-03:00  WARN 8044 --- [suporteos] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2024-09-12T20:21:37.722-03:00  INFO 8044 --- [suporteos] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2024-09-12T20:21:37.753-03:00  INFO 8044 --- [suporteos] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2024-09-12T20:21:37.769-03:00  INFO 8044 --- [suporteos] [restartedMain] c.curso.suporteos.SuporteosApplication   : Started SuporteosApplication in 5.025 seconds (process running for 5.481)
+2024-09-12T20:26:23.223-03:00  INFO 8044 --- [suporteos] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2024-09-12T20:26:23.223-03:00 DEBUG 8044 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists grupoproduto cascade 
+2024-09-12T20:26:23.223-03:00 DEBUG 8044 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop table if exists produto cascade 
+2024-09-12T20:26:23.223-03:00 DEBUG 8044 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_grupoproduto
+2024-09-12T20:26:23.223-03:00 DEBUG 8044 --- [suporteos] [SpringApplicationShutdownHook] org.hibernate.SQL                        : 
+    drop sequence if exists seq_produto
+2024-09-12T20:26:23.223-03:00 TRACE 8044 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Handling #sessionFactoryClosed from [org.hibernate.internal.SessionFactoryImpl@6a0f0b64] for TypeConfiguration
+2024-09-12T20:26:23.223-03:00 DEBUG 8044 --- [suporteos] [SpringApplicationShutdownHook] o.h.type.spi.TypeConfiguration$Scope     : Un-scoping TypeConfiguration [org.hibernate.type.spi.TypeConfiguration$Scope@55de2e98] from SessionFactory [org.hibernate.internal.SessionFactoryImpl@6a0f0b64]
+2024-09-12T20:26:23.239-03:00  WARN 8044 --- [suporteos] [SpringApplicationShutdownHook] o.s.b.f.support.DisposableBeanAdapter    : Invocation of destroy method failed on bean with name 'inMemoryDatabaseShutdownExecutor': org.h2.jdbc.JdbcSQLNonTransientConnectionException: Database is already closed (to disable automatic closing at VM shutdown, add ";DB_CLOSE_ON_EXIT=FALSE" to the db URL) [90121-224]
+2024-09-12T20:26:23.239-03:00  INFO 8044 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2024-09-12T20:26:23.239-03:00  INFO 8044 --- [suporteos] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
